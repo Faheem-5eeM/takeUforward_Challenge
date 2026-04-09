@@ -24,12 +24,6 @@ This project demonstrates the ability to transform a static design concept into 
 
 ---
 
-## Architecture
-
-![App Screenshot](public/your-image.png)
-
----
-
 ## Tech Stack
 
 - **Framework:** React (Vite)  
