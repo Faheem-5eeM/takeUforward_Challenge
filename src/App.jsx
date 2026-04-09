@@ -72,7 +72,7 @@ const HERO_IMAGES = {
 };
 
 const App = () => {
-  const [currentDate, setCurrentDate] = useState(new Date(2026, 0, 1));
+  const [currentDate, setCurrentDate] = useState(new Date());
   const [selection, setSelection] = useState({ start: null, end: null });
   const [notes, setNotes] = useState({});
   const [activeNote, setActiveNote] = useState("");
@@ -166,7 +166,7 @@ const App = () => {
       </div>
 
       {/* Main Calendar Container with Strong High-Fidelity Shadow */}
-      <div className="w-full max-w-5xl md:h-full max-h-[800px] bg-white shadow-[0_40px_100px_-15px_rgba(0,0,0,0.35)] rounded-3xl overflow-hidden flex flex-col md:flex-row relative border-t-[20px] md:border-t-[28px] border-slate-900 ring-1 ring-black/5">
+      <div className="w-full max-w-5xl md:h-full max-h-[800px] bg-white shadow-[0_60px_140px_-10px_rgba(0,0,0,0.5)] rounded-3xl overflow-hidden flex flex-col md:flex-row relative border-t-[20px] md:border-t-[28px] border-slate-900 ring-1 ring-black/5">
         
         {/* Spiral Binder */}
         <div className="absolute top-[-10px] md:top-[-14px] left-0 w-full flex justify-around px-4 sm:px-8 md:px-12 z-20 pointer-events-none">
@@ -255,7 +255,7 @@ const App = () => {
           </div>
 
           {/* Calendar Grid - Flex Centered with Safe Margin */}
-          <div className="order-1 md:order-2 flex-grow flex flex-col justify-start md:justify-center min-h-0 mb-6 md:mb-8">
+          <div className="order-1 md:order-2 flex-grow flex flex-col min-h-0 overflow-hidden">
             <div className="grid grid-cols-7 gap-1 mb-1 sm:mb-2">
               {DAYS_OF_WEEK.map(day => (
                 <div key={day} className="text-center text-[9px] sm:text-[10px] font-black text-slate-300 py-1 tracking-widest uppercase select-none">
@@ -264,7 +264,7 @@ const App = () => {
               ))}
             </div>
 
-            <div className="grid grid-cols-7 gap-1 sm:gap-1.5 md:gap-2 flex-grow content-start md:content-center">
+            <div className="grid grid-cols-7 gap-1 sm:gap-1.5 md:gap-2 overflow-y-auto flex-grow pr-1">
               {daysInMonth.map((date, idx) => {
                 const isToday = date?.toDateString() === todayStr;
                 const isStart = selection.start?.toDateString() === date?.toDateString();
