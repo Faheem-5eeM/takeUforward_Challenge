@@ -30,18 +30,18 @@ const THEMES = {
 };
 
 const MONTH_DESCRIPTIONS = {
-  0: "The quiet beauty of winter's first deep snow",
-  1: "A season of warmth, love, and soft beginnings",
-  2: "Awakening to the vibrant colors of new life",
-  3: "Refreshing showers bringing life to the meadows",
-  4: "Peaks of adventure amidst the alpine bloom",
-  5: "Chasing waves under the infinite summer sun",
-  6: "Basking in the warmth of the golden harvest",
-  7: "Serene reflections on the edge of the season",
-  8: "The first whispers of amber in the woodland",
-  9: "Nature's masterclass in brilliant transition",
-  10: "Stillness and shadows on the road through the fog",
-  11: "Festive glow and the magic of year-end wonder",
+  0: "A fresh start",
+  1: "Moments of love",
+  2: "Nature awakens",
+  3: "Season of bloom",
+  4: "Alive with color",
+  5: "Under the sun",
+  6: "Summer glow",
+  7: "Bright horizons",
+  8: "Autumn begins",
+  9: "Golden transitions",
+  10: "Quiet reflections",
+  11: "Season of joy",
 };
 
 const HOLIDAYS = {
@@ -56,19 +56,19 @@ const HOLIDAYS = {
 };
 
 const HERO_IMAGES = {
-  0: "https://images.unsplash.com/photo-1418985991508-e47386d96a71?auto=format&fit=crop&q=80&w=1200", 
-  1: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=1200", 
-  2: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&q=80&w=1200", 
-  3: "https://images.unsplash.com/photo-1494194127054-0d3d99be001c?auto=format&fit=crop&q=80&w=1200", 
-  4: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200", 
-  5: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200", 
-  6: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1200", 
-  7: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80&w=1200", 
-  8: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&q=80&w=1200", 
-  9: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&q=80&w=1200", 
-  10: "https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&q=80&w=1200", 
-  11: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&q=80&w=1200", 
-  DEFAULT: "https://images.unsplash.com/photo-1434394354979-a235cd36269d?auto=format&fit=crop&q=80&w=1200"
+  0: "https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1200&auto=format&fit=crop", // Jan - New Year fireworks 🎆
+  1: "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop", // Feb - Cozy winter
+  2: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200&auto=format&fit=crop", // Mar - Spring flowers
+  3: "https://images.unsplash.com/photo-1522383225653-ed111181a951?q=80&w=1200&auto=format&fit=crop", // Apr - Cherry blossoms 🌸
+  4: "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?q=80&w=1200&auto=format&fit=crop", // May - Flower field 🌼
+  5: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop", // Jun - Beach
+  6: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop", // Jul - Summer sky
+  7: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop", // Aug - Mountains
+  8: "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop", // Sep - Early autumn
+  9: "https://images.unsplash.com/photo-1477414348463-c0eb7f1359b6?q=80&w=1200&auto=format&fit=crop", // Oct - Fall leaves
+  10: "https://images.unsplash.com/photo-1503435824048-a799a3a84bf7?q=80&w=1200&auto=format&fit=crop", // Nov - Foggy road
+  11: "https://images.unsplash.com/photo-1482517967863-00e15c9b44be?q=80&w=1200&auto=format&fit=crop", // Dec - Christmas 🎄
+  DEFAULT: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
 };
 
 const App = () => {
